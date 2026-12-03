@@ -96,3 +96,7 @@ easyconfigs:
       options:
         # See https://github.com/easybuilders/easybuild-easyconfigs/pull/27449
         from-commit: dcf98ff77c10fba25989d781787b5837c04ea727
+  - ngsLCA-1.0.5-GCC-15.2.0.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27420
+        from-commit: 4503a3769813ee1b5afc1e1088c3ab4d51a9cbbe
